@@ -1,0 +1,6 @@
+mcp
+python-gitlab
+python-dotenv
+atlassian-python-api
+python-jenkins
+GitPython

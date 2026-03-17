@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+        "gitlab-reviewer": {
+            "command": "c:/Users/250002890/dontOpen/gitlabdiffAndComment/venv/Scripts/python.exe",
+            "args": [
+                "-m",
+                "src.main"
+            ],
+            "env": {
+                "GITLAB_TOKEN": "P48k5As2OuSKviUVn_DRZm86MQp1OmV1Zwk.01.0z06vqgah",
+                "GITLAB_URL": "https://gitlab.apps.ge-healthcare.net/",
+                "PYTHONPATH": "c:/Users/250002890/dontOpen/gitlabdiffAndComment"
+            }
+        }
+    }
+}

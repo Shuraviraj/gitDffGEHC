@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gitlab-reviewer": {
+      "command": "C:/path/to/mcp-portable/gitlab-mcp.exe",
+      "args": [],
+      "env": {}
+    }
+  }
+}
